@@ -242,7 +242,7 @@ new file mode 100644
 index 00000000..19f04cc3
 --- /dev/null
 +++ b/lib/abyss++/meson.build
-@@ -0,0 +1,43 @@
+@@ -0,0 +1,42 @@
 +if host_machine.system() == 'windows'
 +  abysspp_chan_switch = 'AbyssChanSwitchWin.cpp'
 +else
@@ -297,7 +297,7 @@ new file mode 100644
 index 00000000..daa91fce
 --- /dev/null
 +++ b/lib/abyss/src/meson.build
-@@ -0,0 +1,66 @@
+@@ -0,0 +1,65 @@
 +abyss_deps = [socket]
 +if host_machine.system() == 'windows'
 +  abyss_socket = 'socket_win.c'
@@ -400,7 +400,7 @@ new file mode 100644
 index 00000000..df9ca84c
 --- /dev/null
 +++ b/lib/expat/meson.build
-@@ -0,0 +1,15 @@
+@@ -0,0 +1,14 @@
 +subdir('gennmtab')
 +subdir('xmltok')
 +subdir('xmlparse')
@@ -485,7 +485,7 @@ new file mode 100644
 index 00000000..9764c08d
 --- /dev/null
 +++ b/lib/libutil++/meson.build
-@@ -0,0 +1,28 @@
+@@ -0,0 +1,27 @@
 +libxmlrpc_utilpp = library(
 +  'xmlrpc_util++',
 +  sources : [
@@ -518,7 +518,7 @@ new file mode 100644
 index 00000000..bb1cc67d
 --- /dev/null
 +++ b/lib/libutil/meson.build
-@@ -0,0 +1,41 @@
+@@ -0,0 +1,40 @@
 +# FIXME: it's default already to 1 in xmlrpc_config.h
 +util_lock_pthread = ['lock_pthread.c']
 +# TODO: handle mscvrt.dll properly
@@ -597,7 +597,7 @@ new file mode 100644
 index 00000000..f65a4dc1
 --- /dev/null
 +++ b/lib/openssl/meson.build
-@@ -0,0 +1,27 @@
+@@ -0,0 +1,26 @@
 +libxmlrpc_openssl = library(
 +  'xmlrpc_openssl',
 +  sources : [
@@ -889,7 +889,7 @@ new file mode 100644
 index 00000000..f0fd74f6
 --- /dev/null
 +++ b/src/cpp/meson.build
-@@ -0,0 +1,223 @@
+@@ -0,0 +1,218 @@
 +libxmlrpc_cpp = library(
 +  'xmlrpc_cpp',
 +  sources : [
@@ -1113,7 +1113,7 @@ new file mode 100644
 index 00000000..8dd22486
 --- /dev/null
 +++ b/src/meson.build
-@@ -0,0 +1,190 @@
+@@ -0,0 +1,185 @@
 +xmlrpc_deps = []
 +xmlrpc_incs = []
 +xmlrpc_libs = [libxmlrpc_util]
