@@ -284,7 +284,6 @@ index 00000000..19f04cc3
 +  version : meson.project_version(),
 +  requires_private : ['xmlrpc_abyss', 'xmlrpc_util', 'xmlrpc_util++'],
 +  libraries : libxmlrpc_abysspp,
-+  install : true,
 +)
 diff --git a/lib/abyss/meson.build b/lib/abyss/meson.build
 new file mode 100644
@@ -363,7 +362,6 @@ index 00000000..daa91fce
 +  version : meson.project_version(),
 +  libraries : libxmlrpc_abyss,
 +  requires_private : 'xmlrpc_util',
-+  install : true,
 +)
 diff --git a/lib/curl_transport/meson.build b/lib/curl_transport/meson.build
 new file mode 100644
@@ -416,7 +414,6 @@ index 00000000..df9ca84c
 +    libxmlrpc_xmlparse,
 +    libxmlrpc_xmltok,
 +  ],
-+  install : true,
 +)
 diff --git a/lib/expat/xmlparse/meson.build b/lib/expat/xmlparse/meson.build
 new file mode 100644
@@ -515,7 +512,6 @@ index 00000000..9764c08d
 +  version : meson.project_version(),
 +  requires_private : 'xmlrpc_util',
 +  libraries : libxmlrpc_utilpp,
-+  install : true,
 +)
 diff --git a/lib/libutil/meson.build b/lib/libutil/meson.build
 new file mode 100644
@@ -562,7 +558,6 @@ index 00000000..bb1cc67d
 +  description : 'Xmlrpc-c utility functions library',
 +  version : meson.project_version(),
 +  libraries : libxmlrpc_util,
-+  install : true,
 +)
 diff --git a/lib/meson.build b/lib/meson.build
 new file mode 100644
@@ -628,7 +623,6 @@ index 00000000..f65a4dc1
 +  version : meson.project_version(),
 +  requires_private : 'xmlrpc_util',
 +  libraries : libxmlrpc_openssl,
-+  install : true,
 +)
 diff --git a/lib/util/meson.build b/lib/util/meson.build
 new file mode 100644
@@ -944,7 +938,6 @@ index 00000000..f0fd74f6
 +  version : meson.project_version(),
 +  requires_private : ['xmlrpc', 'xmlrpc_util', 'xmlrpc_util++'],
 +  libraries : libxmlrpcpp,
-+  install : true,
 +)
 +
 +libxmlrpc_serverpp = library(
@@ -972,7 +965,6 @@ index 00000000..f0fd74f6
 +  version : meson.project_version(),
 +  requires_private : ['xmlrpc', 'xmlrpc++', 'xmlrpc_server', 'xmlrpc_util', 'xmlrpc_util++'],
 +  libraries : libxmlrpc_serverpp,
-+  install : true,
 +)
 +
 +if get_option('abyss-server')
@@ -1005,7 +997,6 @@ index 00000000..f0fd74f6
 +    version : meson.project_version(),
 +    requires_private : ['xmlrpc_abyss', 'xmlrpc_abyss++', 'xmlrpc_server++', 'xmlrpc_server_abyss', 'xmlrpc_util', 'xmlrpc_util++'],
 +    libraries : libxmlrpc_server_abysspp,
-+    install : true,
 +  )
 +endif
 +
@@ -1077,7 +1068,6 @@ index 00000000..f0fd74f6
 +    version : meson.project_version(),
 +    requires_private : ['xmlrpc++', 'xmlrpc_server++', 'xmlrpc_util++'],
 +    libraries : [libxmlrpc_server_pstreampp, libxmlrpc_packetsocket],
-+    install : true,
 +  )
 +endif
 +
@@ -1116,7 +1106,6 @@ index 00000000..f0fd74f6
 +    requires_private : ['xmlrpc', 'xmlrpc++', 'xmlrpc_client', 'xmlrpc_util', 'xmlrpc_util++'],
 +    libraries : libxmlrpc_clientpp,
 +    libraries_private : libxmlrpc_packetsocket,
-+    install : true,
 +  )
 +endif
 diff --git a/src/meson.build b/src/meson.build
@@ -1182,7 +1171,6 @@ index 00000000..8dd22486
 +  version : meson.project_version(),
 +  requires_private : xmlrpc_pkgconfig_req,
 +  libraries : libxmlrpc,
-+  install : true,
 +)
 +
 +libxmlrpc_server = library(
@@ -1211,7 +1199,6 @@ index 00000000..8dd22486
 +  version : meson.project_version(),
 +  requires_private : ['xmlrpc', 'xmlrpc_util'],
 +  libraries : libxmlrpc_server,
-+  install : true,
 +)
 +
 +if get_option('abyss-server')
@@ -1242,7 +1229,6 @@ index 00000000..8dd22486
 +    version : meson.project_version(),
 +    requires_private : ['xmlrpc', 'xmlrpc_server', 'xmlrpc_abyss', 'xmlrpc_util'],
 +    libraries : libxmlrpc_server_abyss,
-+    install : true,
 +  )
 +endif
 +
@@ -1272,7 +1258,6 @@ index 00000000..8dd22486
 +    version : meson.project_version(),
 +    requires_private : ['xmlrpc', 'xmlrpc_server', 'xmlrpc_util'],
 +    libraries : libxmlrpc_server_cgi,
-+    install : true,
 +  )
 +endif
 +
@@ -1308,7 +1293,6 @@ index 00000000..8dd22486
 +    version : meson.project_version(),
 +    requires_private : ['xmlrpc', 'xmlrpc_util'],
 +    libraries : libxmlrpc_client,
-+    install : true,
 +  )
 +endif
 +
